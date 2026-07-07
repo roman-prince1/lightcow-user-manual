@@ -1,0 +1,135 @@
+<div class="page">
+
+
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Animal Management</span>
+  </div>
+
+  
+  <h1>Animal Management</h1>
+
+ <img src="images/image41.png" alt="LightCow Login Page" class="doc-image"/>
+
+  
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Add, edit, and manage animal records including identification, breed information, health history, and tracker assignments.</p>
+  </div>
+
+  
+  <section class="doc-section">
+    <h2>Adding a New Animal</h2>
+    <ol>
+      <li>Click "Add Animal" button in the Animal Management section</li>
+      <li>Enter required information (ID, name, species, breed)</li>
+      <li>Add optional details (birth date, weight, color, markings)</li>
+      <li>Assign to a site or group</li>
+      <li>Assign a GPS tracker if available</li>
+      <li>Upload photos for visual identification</li>
+      <li>Click "Save" to create the record</li>
+    </ol>
+  </section>
+
+  
+  <section class="doc-section">
+    <h2>Animal Profile Information</h2>
+
+     <img src="images/image46.png" alt="LightCow Login Page" class="doc-image"/>
+
+
+    <div class="profile-list">
+      <div class="profile-card">
+        <h4>Basic Information</h4>
+        <p>ID, name, species, breed, sex, date of birth, weight, color</p>
+      </div>
+      <div class="profile-card">
+        <h4>Health Records</h4>
+        <p>Medical history, vaccinations, treatments, veterinary notes</p>
+      </div>
+      <div class="profile-card">
+        <h4>Tracking Assignment</h4>
+        <p>Assigned GPS tracker, tracker status, last known location</p>
+      </div>
+      <div class="profile-card">
+        <h4>Genealogy</h4>
+        <p>Dam, sire, offspring records for breeding management</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="doc-section">
+    <h2>Bulk Operations</h2>
+    <p>Efficiently manage multiple animals simultaneously:</p>
+    <ul>
+      <li><strong>Import Animals:</strong> Upload CSV file with animal data for bulk creation</li>
+      <li><strong>Bulk Edit:</strong> Update common fields for multiple selected animals</li>
+      <li><strong>Group Assignment:</strong> Assign multiple animals to sites or groups at once</li>
+      <li><strong>Export Data:</strong> Download animal records in CSV or Excel format</li>
+    </ul>
+
+    <div class="info-banner green">
+      <mat-icon>info</mat-icon>
+      <p><strong>CSV Import Template:</strong> Download the import template from the Import Animals page to ensure correct formatting.</p>
+    </div>
+  </section>
+
+  
+  <section class="doc-section">
+    <h2>Searching and Filtering</h2>
+    <p>Quickly find animals using search and filter tools:</p>
+
+    <div class="filter-table">
+      <div class="filter-row">
+        <span class="label">Search:</span>
+        <span class="value">Find by ID, name, or tag number</span>
+      </div>
+      <div class="filter-row">
+        <span class="label">Filter by Site:</span>
+        <span class="value">Show animals at specific locations</span>
+      </div>
+      <div class="filter-row">
+        <span class="label">Filter by Status:</span>
+        <span class="value">Active, inactive, or deceased animals</span>
+      </div>
+      <div class="filter-row">
+        <span class="label">Filter by Tracker:</span>
+        <span class="value">Tracked, untracked, or tracker status</span>
+      </div>
+    </div>
+  </section>
+
+  
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/tracker-management">
+        <mat-icon>chevron_right</mat-icon> Tracker Management
+      </a>
+      <a routerLink="/herd-prophylaxis">
+        <mat-icon>chevron_right</mat-icon> Herd Prophylaxis
+      </a>
+    </div>
+  </div>
+
+  
+  <div class="page-nav">
+    <a routerLink="/alerts" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Alerts & Notifications</span>
+      </div>
+    </a>
+    <a routerLink="/tracker-management" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Tracker Management</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

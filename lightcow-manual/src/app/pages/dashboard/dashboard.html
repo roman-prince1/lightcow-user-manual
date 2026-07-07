@@ -1,0 +1,178 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Dashboard</span>
+  </div>
+
+  <h1>Dashboard Overview</h1>
+
+    <!-- Login page screenshot -->
+  <img src="images/image2.png" alt="LightCow Login Page" class="doc-image"/>
+
+
+
+  <div class="info-banner blue">
+    <mat-icon>info</mat-icon>
+    <p>The Dashboard provides a comprehensive overview of your livestock monitoring operations, including animal statistics, alerts, and quick access to key features.</p>
+  </div>
+
+  <!-- SECTION 1: Dashboard Components -->
+  <section class="doc-section">
+    <h2>Dashboard Components</h2>
+    <p>The main dashboard consists of several key sections:</p>
+
+    <div class="components-grid">
+      <div class="component-card">
+        <h4>Summary Statistics</h4>
+        <ul>
+          <li>Total Animals Being Monitored</li>
+          <li>Active GPS Trackers</li>
+          <li>Offline Trackers</li>
+          <li>Active Alerts</li>
+          <li>Animals Outside Geofences</li>
+        </ul>
+      </div>
+      <div class="component-card">
+        <h4>Quick Actions</h4>
+        <ul>
+          <li>Add New Animal</li>
+          <li>Assign Tracker</li>
+          <li>Create Geofence</li>
+          <li>View All Alerts</li>
+          <li>Generate Report</li>
+        </ul>
+      </div>
+      <div class="component-card">
+        <h4>Live Map Preview</h4>
+        
+         <!-- Login page screenshot -->
+  <img src="images/image3.png" alt="LightCow Login Page" class="doc-image"/>
+
+        <p>Interactive map showing current animal locations with colored markers indicating health status.</p>
+      </div>
+      <div class="component-card">
+        <h4>Recent Activity</h4>
+        <p>Timeline of recent system events, alerts, and user actions for quick reference.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Understanding Summary Cards -->
+  <section class="doc-section">
+    <h2>Understanding Summary Cards</h2>
+    <p>The top row displays summary cards with real-time statistics:</p>
+
+    <div class="summary-list">
+      <div class="summary-item">
+        <h4>Total Animals</h4>
+        <p>Displays the total number of animals registered in the system. Click to view the complete animal list.</p>
+      </div>
+      <div class="summary-item">
+        <h4>Active Trackers</h4>
+        <p>Shows the number of GPS trackers currently online and transmitting data. Green indicates healthy status.</p>
+      </div>
+      <div class="summary-item">
+        <h4>Active Alerts</h4>
+        <p>Number of unresolved alerts requiring attention. Red badge indicates critical alerts.</p>
+      </div>
+      <div class="summary-item">
+        <h4>Health Status</h4>
+        <p>Overview of herd health based on physiological monitoring data and recent alerts.</p>
+      </div>
+    </div>
+
+    <div class="info-banner blue">
+      <mat-icon>info</mat-icon>
+      <p><strong>Refresh Rate:</strong> Dashboard statistics automatically update every 30 seconds. Click the refresh icon to manually update data immediately.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Customizing Your Dashboard -->
+  <section class="doc-section">
+    <h2>Customizing Your Dashboard</h2>
+    <p>You can customize which widgets and information appear on your dashboard:</p>
+
+    <div class="custom-list">
+      <div class="custom-item">
+        <h4>1. Click the "Customize Dashboard" button</h4>
+        <p>Located in the top-right corner of the dashboard.</p>
+      </div>
+      <div class="custom-item">
+        <h4>2. Select which widgets to display</h4>
+        <p>Toggle widgets on/off and drag to rearrange their position.</p>
+      </div>
+      <div class="custom-item">
+        <h4>3. Configure widget settings</h4>
+        <p>Click the gear icon on each widget to adjust its display options.</p>
+      </div>
+      <div class="custom-item">
+        <h4>4. Save your layout</h4>
+        <p>Click "Save Layout" to preserve your customizations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Dashboard Filters -->
+  <section class="doc-section">
+    <h2>Dashboard Filters</h2>
+    <p>Use filters to focus on specific subsets of your livestock operation:</p>
+
+    <div class="filter-table">
+      <div class="filter-header">Available Filters</div>
+      <div class="filter-row">
+        <span class="label">Site Filter:</span>
+        <span class="value">View animals at specific locations or pastures</span>
+      </div>
+      <div class="filter-row">
+        <span class="label">Animal Type:</span>
+        <span class="value">Filter by cattle, sheep, goats, or other livestock</span>
+      </div>
+      <div class="filter-row">
+        <span class="label">Health Status:</span>
+        <span class="value">Show only animals with health concerns or alerts</span>
+      </div>
+      <div class="filter-row">
+        <span class="label">Date Range:</span>
+        <span class="value">Filter activity and statistics by time period</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED TOPICS -->
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/live-tracking">
+        <mat-icon>chevron_right</mat-icon> Live Tracking
+      </a>
+      <a routerLink="/alerts">
+        <mat-icon>chevron_right</mat-icon> Alerts & Notifications
+      </a>
+      <a routerLink="/physiological-monitoring">
+        <mat-icon>chevron_right</mat-icon> Physiological Monitoring
+      </a>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT NAVIGATION -->
+  <div class="page-nav">
+    <a routerLink="/login" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Login</span>
+      </div>
+    </a>
+    <a routerLink="/live-tracking" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Live Tracking</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

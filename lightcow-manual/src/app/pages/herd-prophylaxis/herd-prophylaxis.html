@@ -1,0 +1,149 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Herd Prophylaxis</span>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <h1>Herd Prophylaxis</h1>
+
+  <img src="images/image79.png" alt="LightCow Login Page" class="doc-image"/>
+  <img src="images/image80.png" alt="LightCow Login Page" class="doc-image"/>
+
+
+
+  <!-- INFO BANNER -->
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Manage vaccination schedules, treatment records, and prophylaxis programs to maintain herd health and regulatory compliance.</p>
+  </div>
+
+  <!-- SECTION 1: Recording Vaccinations -->
+  <section class="doc-section">
+    <h2>Recording Vaccinations</h2>
+    <ol>
+      <li>Select the animal(s) receiving treatment</li>
+      <li>Click "Add Vaccination Record"</li>
+      <li>Choose vaccine type from the dropdown or add custom</li>
+      <li>Enter administration date and dosage</li>
+      <li>Record batch/lot number for traceability</li>
+      <li>Set next due date for booster if applicable</li>
+      <li>Add notes (veterinarian name, reactions, etc.)</li>
+      <li>Save the vaccination record</li>
+    </ol>
+
+    <div class="info-banner green">
+      <mat-icon>info</mat-icon>
+      <p><strong>Automatic Reminders:</strong> The system will generate alerts when vaccinations are due for renewal based on the schedule you configure.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Treatment Types -->
+  <section class="doc-section">
+    <h2>Treatment Types</h2>
+
+    <div class="treatment-grid">
+      <div class="treatment-card">
+        <h4>Vaccinations</h4>
+        <p>Immunizations against diseases with tracking for initial doses and boosters</p>
+      </div>
+      <div class="treatment-card">
+        <h4>Deworming</h4>
+        <p>Parasite control treatments with scheduled intervals</p>
+      </div>
+      <div class="treatment-card">
+        <h4>Antibiotics</h4>
+        <p>Therapeutic treatments with withdrawal periods for food safety</p>
+      </div>
+      <div class="treatment-card">
+        <h4>Preventive Care</h4>
+        <p>Hoof care, nutritional supplements, and other preventive measures</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Prophylaxis Programs -->
+  <section class="doc-section">
+    <h2>Prophylaxis Programs</h2>
+    <p>Create standardized treatment programs for your herd:</p>
+    <ol>
+      <li>Navigate to Herd Prophylaxis → Programs</li>
+      <li>Click "Create New Program"</li>
+      <li>Define program name and description</li>
+      <li>Add treatment schedule with intervals</li>
+      <li>Assign animals or groups to the program</li>
+      <li>Enable automatic reminder notifications</li>
+      <li>Save and activate the program</li>
+    </ol>
+  </section>
+
+  <!-- SECTION 4: Compliance Tracking -->
+  <section class="doc-section">
+    <h2>Compliance Tracking</h2>
+
+    <div class="compliance-list">
+      <div class="compliance-item">
+        <h4>Withdrawal Periods</h4>
+        <p>Automatically track meat and milk withdrawal periods after antibiotic treatments to ensure food safety compliance.</p>
+      </div>
+      <div class="compliance-item">
+        <h4>Batch Traceability</h4>
+        <p>Maintain records of vaccine and medication lot numbers for regulatory compliance and product recalls.</p>
+      </div>
+      <div class="compliance-item">
+        <h4>Audit Reports</h4>
+        <p>Generate comprehensive treatment reports for regulatory audits and certification programs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Viewing Treatment History -->
+  <section class="doc-section">
+    <h2>Viewing Treatment History</h2>
+    <p>Access complete prophylaxis records:</p>
+    <img src="images/image83.png" alt="LightCow Login Page" class="doc-image"/>
+
+    <ul>
+      <li><strong>Individual Animal:</strong> View all treatments for a single animal</li>
+      <li><strong>Herd Summary:</strong> See upcoming and overdue treatments across the herd</li>
+      <li><strong>Treatment Type:</strong> Filter by vaccine, dewormer, or medication</li>
+      <li><strong>Date Range:</strong> Review treatments within specific time periods</li>
+      <li><strong>Export Records:</strong> Download treatment data for external record keeping</li>
+    </ul>
+  </section>
+
+  <!-- RELATED TOPICS -->
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/animal-management">
+        <mat-icon>chevron_right</mat-icon> Animal Management
+      </a>
+      <a routerLink="/alerts">
+        <mat-icon>chevron_right</mat-icon> Alerts & Notifications
+      </a>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT NAVIGATION -->
+  <div class="page-nav">
+    <a routerLink="/site-management" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Site Management</span>
+      </div>
+    </a>
+    <a routerLink="/configuration" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Configuration</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

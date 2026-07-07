@@ -1,0 +1,216 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Configuration</span>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <h1>Configuration</h1>
+
+   <img src="images/image84.png" alt="LightCow Login Page" class="doc-image"/>
+
+  <!-- INFO BANNER -->
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Configure system settings, user preferences, notification channels, alert thresholds, and platform customization options.</p>
+  </div>
+
+  <!-- SECTION 1: General Settings -->
+  <section class="doc-section">
+    <h2>General Settings</h2>
+
+    <div class="settings-list">
+      <div class="settings-card">
+        <h4>Time Zone</h4>
+        <p>Set your local time zone to ensure all timestamps display correctly. Navigate to Configuration → General → Time Zone.</p>
+      </div>
+      <div class="settings-card">
+        <h4>Language</h4>
+        <p>Choose your preferred interface language from available options.</p>
+      </div>
+      <div class="settings-card">
+        <h4>Units of Measurement</h4>
+        <p>Select metric or imperial units for weight, distance, and temperature displays.</p>
+      </div>
+      <div class="settings-card">
+        <h4>Date Format</h4>
+        <p>Choose date display format (MM/DD/YYYY, DD/MM/YYYY, or YYYY-MM-DD).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Notification Settings -->
+  <section class="doc-section">
+    <h2>Notification Settings</h2>
+    <p>Configure how and when you receive alerts:</p>
+
+    <div class="notification-list">
+      <div class="notification-item">
+        <h4>Email Notifications</h4>
+        <ul>
+          <li>Add or update email addresses for alerts</li>
+          <li>Choose which alert types to receive via email</li>
+          <li>Set quiet hours to suppress non-critical emails</li>
+        </ul>
+      </div>
+      <div class="notification-item">
+        <h4>SMS Notifications</h4>
+        <ul>
+          <li>Register mobile numbers for text alerts</li>
+          <li>Select critical-only or all-alerts mode</li>
+          <li>Verify phone numbers to activate SMS</li>
+        </ul>
+      </div>
+      <div class="notification-item">
+        <h4>In-App Notifications</h4>
+        <ul>
+          <li>Enable browser notifications for real-time alerts</li>
+          <li>Configure notification sounds</li>
+          <li>Set notification retention period</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="info-banner green">
+      <mat-icon>info</mat-icon>
+      <p><strong>Notification Testing:</strong> Use the "Send Test Notification" button to verify your notification channels are working correctly.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Display Settings -->
+  <section class="doc-section">
+    <h2>Display Settings</h2>
+    <p>Customize the platform's visual appearance:</p>
+
+    <div class="display-grid">
+      <div class="display-card">
+        <h4>Map Style</h4>
+        <p>Set default map view: Satellite, Street, or Terrain</p>
+      </div>
+      <div class="display-card">
+        <h4>Dashboard Layout</h4>
+        <p>Choose which widgets appear on your dashboard</p>
+      </div>
+      <div class="display-card">
+        <h4>Data Refresh Rate</h4>
+        <p>Set how often live data updates (30s, 1m, 5m)</p>
+      </div>
+      <div class="display-card">
+        <h4>Theme</h4>
+        <p>Select light or dark mode for the interface</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: User Account Settings -->
+  <section class="doc-section">
+    <h2>User Account Settings</h2>
+
+    <div class="account-list">
+      <div class="account-item">
+        <h4>1. Update Profile Information</h4>
+        <p>Change name, email, phone number, and contact details.</p>
+      </div>
+      <div class="account-item">
+        <h4>2. Change Password</h4>
+        <p>Update your password regularly for security. Requires current password verification.</p>
+      </div>
+      <div class="account-item">
+        <h4>3. Multi-Factor Authentication</h4>
+        <p>Enable MFA for enhanced account security using SMS or authenticator app.</p>
+      </div>
+      <div class="account-item">
+        <h4>4. Session Management</h4>
+        <p>View active sessions and log out from other devices remotely.</p>
+      </div>
+    </div>
+
+    <div class="info-banner red">
+      <mat-icon>error_outline</mat-icon>
+      <p><strong>Password Changes:</strong> After changing your password, you'll be logged out from all devices and need to log in again with the new password.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Alert Threshold Configuration -->
+  <section class="doc-section">
+    <h2>Alert Threshold Configuration</h2>
+    <p>Set custom thresholds for health and system alerts:</p>
+
+    <div class="threshold-table">
+      <div class="threshold-row">
+        <span class="label">Temperature Alerts:</span>
+        <span class="value">Define high/low temperature thresholds by animal type</span>
+      </div>
+      <div class="threshold-row">
+        <span class="label">Heart Rate Alerts:</span>
+        <span class="value">Set normal ranges and critical levels</span>
+      </div>
+      <div class="threshold-row">
+        <span class="label">Activity Level Alerts:</span>
+        <span class="value">Configure alerts for abnormal activity patterns</span>
+      </div>
+      <div class="threshold-row">
+        <span class="label">Tracker Battery Alerts:</span>
+        <span class="value">Set low battery warning and critical levels</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: Organization Settings -->
+  <section class="doc-section">
+    <h2>Organization Settings</h2>
+    <p>(Administrator access required for these settings)</p>
+
+     <img src="images/image85.png" alt="LightCow Login Page" class="doc-image"/>
+
+    <div class="org-list">
+      <div class="org-card">
+        <h4>User Management</h4>
+        <p>Add, remove, and manage user accounts and permissions</p>
+      </div>
+      <div class="org-card">
+        <h4>Role Permissions</h4>
+        <p>Configure access levels for different user roles</p>
+      </div>
+      <div class="org-card">
+        <h4>Data Retention</h4>
+        <p>Set how long historical data is retained in the system</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED TOPICS -->
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/alerts">
+        <mat-icon>chevron_right</mat-icon> Alerts & Notifications
+      </a>
+      <a routerLink="/getting-started">
+        <mat-icon>chevron_right</mat-icon> Getting Started
+      </a>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT NAVIGATION -->
+  <div class="page-nav">
+    <a routerLink="/herd-prophylaxis" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Herd Prophylaxis</span>
+      </div>
+    </a>
+    <a routerLink="/glossary" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Glossary</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

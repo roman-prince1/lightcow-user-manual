@@ -1,0 +1,163 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Tracker Management</span>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <h1>Tracker Management</h1>
+
+  <img src="images/image55.png" alt="LightCow Login Page" class="doc-image"/>
+
+  <!-- INFO BANNER -->
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Manage GPS tracking devices, monitor battery levels, assign trackers to animals, and troubleshoot device connectivity issues.</p>
+  </div>
+
+  <!-- SECTION 1: Tracker Overview -->
+  <section class="doc-section">
+    <h2>Tracker Overview</h2>
+    <p>The Tracker Management section displays all registered GPS devices with key status information:</p>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h4>Online Status</h4>
+        <p>Green (online), Yellow (intermittent), Red (offline)</p>
+      </div>
+      <div class="stat-card">
+        <h4>Battery Level</h4>
+        <p>Current charge percentage and estimated remaining time</p>
+      </div>
+      <div class="stat-card">
+        <h4>Signal Strength</h4>
+        <p>GPS and cellular signal quality indicators</p>
+      </div>
+      <div class="stat-card">
+        <h4>Assignment Status</h4>
+        <p>Animal currently assigned or unassigned</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Adding a New Tracker -->
+  <section class="doc-section">
+    <h2>Adding a New Tracker</h2>
+    <ol>
+      <li>Click "Add Tracker" button</li>
+      <li>Enter tracker device ID (found on device label)</li>
+      <li>Select tracker model from dropdown</li>
+      <li>Assign a friendly name for easy identification</li>
+      <li>Configure update frequency settings</li>
+      <li>Click "Register Tracker" to add to system</li>
+    </ol>
+
+    <div class="info-banner green">
+      <mat-icon>info</mat-icon>
+      <p><strong>Activation:</strong> New trackers may take 5-10 minutes to appear online after registration as they synchronize with the network.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Assigning Trackers to Animals -->
+  <section class="doc-section">
+    <h2>Assigning Trackers to Animals</h2>
+    <p>Connect trackers to specific animals for monitoring:</p>
+
+    <img src="images/image59.png" alt="LightCow Login Page" class="doc-image"/>
+    <ol>
+      <li>Select an unassigned tracker from the list</li>
+      <li>Click "Assign to Animal"</li>
+      <li>Choose the animal from the dropdown or search</li>
+      <li>Confirm the assignment</li>
+      <li>Physically attach the tracker to the animal</li>
+    </ol>
+
+    <div class="info-banner red">
+      <mat-icon>error_outline</mat-icon>
+      <p><strong>Physical Attachment:</strong> Ensure trackers are securely attached using appropriate collars or harnesses. Loose devices may be lost or damaged.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Tracker Configuration -->
+  <section class="doc-section">
+    <h2>Tracker Configuration</h2>
+    <img src="images/image61.png" alt="LightCow Login Page" class="doc-image"/>
+
+    <div class="config-list">
+      <div class="config-item">
+        <h4>Update Frequency</h4>
+        <p>Set how often the tracker reports location: Every 30 seconds, 1 minute, 5 minutes, or custom interval. More frequent updates drain battery faster.</p>
+      </div>
+      <div class="config-item">
+        <h4>Power Saving Mode</h4>
+        <p>Enable to extend battery life by reducing update frequency when the animal is stationary.</p>
+      </div>
+      <div class="config-item">
+        <h4>Motion Sensitivity</h4>
+        <p>Adjust the threshold for detecting animal movement and triggering location updates.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Troubleshooting Tracker Issues -->
+  <section class="doc-section">
+    <h2>Troubleshooting Tracker Issues</h2>
+
+    <div class="trouble-list">
+      <div class="trouble-card">
+        <h4>Tracker Offline</h4>
+        <p>Common solutions:</p>
+        <ul>
+          <li>Check battery level and recharge if needed</li>
+          <li>Verify cellular coverage in the area</li>
+          <li>Restart the tracker device</li>
+          <li>Contact support if offline for more than 24 hours</li>
+        </ul>
+      </div>
+      <div class="trouble-card">
+        <h4>Inaccurate Location</h4>
+        <p>Possible causes:</p>
+        <ul>
+          <li>Poor GPS signal (trees, buildings, valleys)</li>
+          <li>Tracker positioning (ensure antenna is upward-facing)</li>
+          <li>Clear sky view required for best accuracy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED TOPICS -->
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/animal-management">
+        <mat-icon>chevron_right</mat-icon> Animal Management
+      </a>
+      <a routerLink="/live-tracking">
+        <mat-icon>chevron_right</mat-icon> Live Tracking
+      </a>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT NAVIGATION -->
+  <div class="page-nav">
+    <a routerLink="/animal-management" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Animal Management</span>
+      </div>
+    </a>
+    <a routerLink="/site-management" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Site Management</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

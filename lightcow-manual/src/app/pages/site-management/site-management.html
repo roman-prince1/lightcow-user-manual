@@ -1,0 +1,158 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Site Management</span>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <h1>Site Management</h1>
+   <img src="images/image63.png" alt="LightCow Login Page" class="doc-image"/>
+
+
+  <!-- INFO BANNER -->
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Create and manage geofenced areas, pastures, facilities, and monitoring zones to track animal movements and trigger location-based alerts.</p>
+  </div>
+
+  <!-- SECTION 1: Creating a Geofence -->
+  <section class="doc-section">
+    <h2>Creating a Geofence</h2>
+    <p>Geofences are virtual boundaries that trigger alerts when animals enter or exit defined areas.</p>
+    <ol>
+      <li>Navigate to Site Management and click "Create Geofence"</li>
+      <li>Enter a name and description for the site</li>
+      <li>Select geofence shape: Circle, Rectangle, or Custom Polygon</li>
+      <li>Draw the boundary on the map using the drawing tools</li>
+      <li>Configure alert settings for entry/exit events</li>
+      <li>Save the geofence</li>
+    </ol>
+  </section>
+
+  <!-- SECTION 2: Geofence Types -->
+  <section class="doc-section">
+    <h2>Geofence Types</h2>
+
+    <div class="type-list">
+      <div class="type-card">
+        <h4>Pastures</h4>
+        <p>Grazing areas where animals should normally be located. Alert when animals leave.</p>
+      </div>
+      <div class="type-card">
+        <h4>Facilities</h4>
+        <p>Barns, pens, feeding areas, and other structures. Track time spent in facilities.</p>
+      </div>
+      <div class="type-card">
+        <h4>Restricted Areas</h4>
+        <p>Zones where animals should not enter. Alert immediately upon entry.</p>
+      </div>
+      <div class="type-card">
+        <h4>Water Sources</h4>
+        <p>Ponds, streams, or water troughs. Monitor access and usage patterns.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Editing Geofences -->
+  <section class="doc-section">
+    <h2>Editing Geofences</h2>
+    <p>Modify existing geofences as your needs change:</p>
+    <ul>
+      <li>Select the geofence from the Site Management list</li>
+      <li>Click "Edit" to modify name, description, or settings</li>
+      <li>Click "Resize" to adjust the boundary shape</li>
+      <li>Click "Move" to relocate the entire geofence</li>
+      <li>Save changes when complete</li>
+    </ul>
+
+    <div class="info-banner green">
+      <mat-icon>info</mat-icon>
+      <p><strong>Historical Data:</strong> Editing a geofence boundary does not affect historical trip data. Past movements are preserved with original geofence definitions.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Site Statistics -->
+  <section class="doc-section">
+    <h2>Site Statistics</h2>
+    <p>View detailed analytics for each geofenced site:</p>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h4>Current Occupancy</h4>
+        <p>Number of animals currently within the geofence</p>
+      </div>
+      <div class="stat-card">
+        <h4>Entry/Exit Events</h4>
+        <p>Log of all animals entering and exiting the site</p>
+      </div>
+      <div class="stat-card">
+        <h4>Average Dwell Time</h4>
+        <p>How long animals typically stay in the area</p>
+      </div>
+      <div class="stat-card">
+        <h4>Usage Patterns</h4>
+        <p>Peak hours and seasonal trends for site usage</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Alert Configuration -->
+  <section class="doc-section">
+    <h2>Alert Configuration</h2>
+    <p>Configure different alert types for each geofence:</p>
+
+    <div class="alert-config-table">
+      <div class="config-row">
+        <span class="label">Entry Alert:</span>
+        <span class="value">Notify when an animal enters the geofence</span>
+      </div>
+      <div class="config-row">
+        <span class="label">Exit Alert:</span>
+        <span class="value">Notify when an animal leaves the geofence</span>
+      </div>
+      <div class="config-row">
+        <span class="label">Dwell Time Alert:</span>
+        <span class="value">Alert if animal stays too long or too short</span>
+      </div>
+      <div class="config-row">
+        <span class="label">Capacity Alert:</span>
+        <span class="value">Warn when too many animals are in the area</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED TOPICS -->
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/live-tracking">
+        <mat-icon>chevron_right</mat-icon> Live Tracking
+      </a>
+      <a routerLink="/alerts">
+        <mat-icon>chevron_right</mat-icon> Alerts & Notifications
+      </a>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT NAVIGATION -->
+  <div class="page-nav">
+    <a routerLink="/tracker-management" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Tracker Management</span>
+      </div>
+    </a>
+    <a routerLink="/herd-prophylaxis" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Herd Prophylaxis</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

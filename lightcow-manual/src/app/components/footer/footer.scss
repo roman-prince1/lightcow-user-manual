@@ -1,0 +1,63 @@
+.footer-section {
+  margin-left: 240px; // ✅ same as content-area — pushes footer past sidebar
+  background: #ffffff;
+  color: #333;
+  padding: 48px 40px 0;
+  border-top: 1px solid #e0e0e0;
+
+  .footer-main {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+
+    .footer-col {
+
+      h3 {
+        font-size: 14px;
+        font-weight: 700;
+        color: #1a1a1a;
+        margin-bottom: 16px;
+      }
+
+      &.brand-col p {
+        font-size: 13px;
+        color: #666;
+        line-height: 1.6;
+        max-width: 260px;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        li {
+          font-size: 13px;
+          color: #555;
+          cursor: pointer;
+          transition: color 0.2s;
+
+          &:hover { color: #2e5192; }
+        }
+      }
+
+      p {
+        font-size: 13px;
+        color: #555;
+        margin-bottom: 6px;
+      }
+    }
+  }
+
+  .copyright {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 13px;
+    color: #888;
+    border-top: 1px solid #e0e0e0;
+  }
+}

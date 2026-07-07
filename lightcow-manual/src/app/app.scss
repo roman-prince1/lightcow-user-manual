@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-layout {
+  display: flex;
+  margin-top: 64px;
+}
+
+.content-area {
+  flex: 1;
+  margin-left: 0; // ✅ full width by default (sidebar closed)
+  min-height: calc(100vh - 64px);
+  background: #f5f5f5;
+  padding: 0;
+  transition: margin-left 0.4s ease;
+
+  &.expanded {
+    margin-left: 240px; // ✅ shifts right when sidebar open
+  }
+}

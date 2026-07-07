@@ -1,0 +1,123 @@
+<div class="page">
+
+  
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Alerts & Notifications</span>
+  </div>
+
+  
+  <h1>Alerts & Notifications</h1>
+
+  <img src="images/image34.png" alt="LightCow Login Page" class="doc-image"/>
+
+
+  
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Configure and manage alerts for geofence breaches, health anomalies, tracker issues, and other important events requiring immediate attention.</p>
+  </div>
+
+  
+  <section class="doc-section">
+    <h2>Alert Types</h2>
+
+    <div class="alert-list">
+      <div class="alert-card critical">
+        <h4>Critical Alerts</h4>
+        <p>Severe health issues, tracker offline for extended period, animal missing</p>
+      </div>
+      <div class="alert-card warning">
+        <h4>Warning Alerts</h4>
+        <p>Health metrics outside normal range, geofence breach, low tracker battery</p>
+      </div>
+      <div class="alert-card info">
+        <h4>Informational Alerts</h4>
+        <p>Tracker reconnected, animal entered new site, routine notifications</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="doc-section">
+    <h2>Managing Alerts</h2>
+    <p>View and manage active alerts from the Alerts dashboard:</p>
+    <ul>
+      <li><strong>View Active Alerts:</strong> See all unresolved alerts sorted by priority</li>
+      <li><strong>Acknowledge Alerts:</strong> Mark alerts as acknowledged to track response</li>
+      <li><strong>Resolve Alerts:</strong> Close alerts after addressing the issue</li>
+      <li><strong>Add Notes:</strong> Document actions taken for each alert</li>
+      <li><strong>Filter Alerts:</strong> Sort by type, animal, site, or date</li>
+    </ul>
+  </section>
+
+  
+  <section class="doc-section">
+    <h2>Notification Channels</h2>
+
+    <div class="channels-grid">
+      <div class="channel-card">
+        <h4>Email</h4>
+        <p>Detailed alert information sent to registered email</p>
+      </div>
+      <div class="channel-card">
+        <h4>SMS</h4>
+        <p>Text message alerts for critical events</p>
+      </div>
+      <div class="channel-card">
+        <h4>In-App</h4>
+        <p>Notifications within the platform interface</p>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="doc-section">
+    <h2>Configuring Alert Rules</h2>
+    <ol>
+      <li>Navigate to Configuration → Alert Settings</li>
+      <li>Select the alert type to configure</li>
+      <li>Set trigger conditions and thresholds</li>
+      <li>Choose notification channels and recipients</li>
+      <li>Save the alert rule</li>
+    </ol>
+
+    <div class="info-banner green">
+      <mat-icon>info</mat-icon>
+      <p><strong>Escalation Rules:</strong> Configure automatic escalation to additional contacts if alerts remain unresolved after a specified time period.</p>
+    </div>
+  </section>
+
+
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/physiological-monitoring">
+        <mat-icon>chevron_right</mat-icon> Physiological Monitoring
+      </a>
+      <a routerLink="/configuration">
+        <mat-icon>chevron_right</mat-icon> Configuration
+      </a>
+    </div>
+  </div>
+
+  
+  <div class="page-nav">
+    <a routerLink="/physiological-monitoring" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Physiological Monitoring</span>
+      </div>
+    </a>
+    <a routerLink="/animal-management" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Animal Management</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

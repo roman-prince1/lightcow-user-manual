@@ -1,0 +1,128 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Physiological Monitoring</span>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <h1>Physiological Monitoring</h1>
+
+  <img src="images/image23.png" alt="LightCow Login Page" class="doc-image"/>
+
+  <!-- INFO BANNER -->
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Monitor vital health indicators including heart rate, temperature, activity levels, and other physiological metrics to ensure herd health.</p>
+  </div>
+
+  <!-- SECTION 1: Available Health Metrics -->
+  <section class="doc-section">
+    <h2>Available Health Metrics</h2>
+
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <h4>Heart Rate</h4>
+        <p>Beats per minute monitoring for early detection of stress or illness</p>
+      </div>
+      <div class="metric-card">
+        <h4>Body Temperature</h4>
+        <p>Core temperature tracking to identify fever or hypothermia</p>
+      </div>
+      <div class="metric-card">
+        <h4>Activity Level</h4>
+        <p>Movement intensity indicating normal behavior or lethargy</p>
+      </div>
+      <div class="metric-card">
+        <h4>Rumination</h4>
+        <p>Digestive health indicator for cattle monitoring</p>
+      </div>
+    </div>
+
+    <div class="info-banner green">
+      <mat-icon>info</mat-icon>
+      <p><strong>Sensor Requirements:</strong> Physiological monitoring requires compatible sensors. Not all GPS trackers include health monitoring capabilities.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 2: Viewing Health Data -->
+  <section class="doc-section">
+    <h2>Viewing Health Data</h2>
+  <img src="images/image27.png" alt="LightCow Login Page" class="doc-image"/>
+
+    <ol>
+      <li>Navigate to Physiological Monitoring from the main menu</li>
+      <li>Select an animal from the list</li>
+      <li>Choose the time range for data display (24 hours, 7 days, 30 days, custom)</li>
+      <li>View graphs and charts showing metric trends over time</li>
+    </ol>
+  </section>
+
+  <!-- SECTION 3: Setting Health Thresholds -->
+  <section class="doc-section">
+    <h2>Setting Health Thresholds</h2>
+    <p>Configure alert thresholds for each metric:</p>
+    <ul>
+      <li>Define normal ranges for each physiological parameter</li>
+      <li>Set warning levels for minor deviations</li>
+      <li>Set critical levels for severe abnormalities</li>
+      <li>Customize thresholds by animal type, age, and individual baselines</li>
+    </ul>
+
+    <div class="info-banner red">
+      <mat-icon>error_outline</mat-icon>
+      <p><strong>Medical Advice:</strong> While physiological monitoring aids in early detection, it does not replace professional veterinary care. Consult a veterinarian for health concerns.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Health Reports -->
+  <section class="doc-section">
+    <h2>Health Reports</h2>
+    <p>Generate comprehensive health reports:</p>
+
+    <div class="report-list">
+      <div class="report-card">
+        <h4>Individual Animal Report</h4>
+        <p>Detailed health history and trends for a single animal</p>
+      </div>
+      <div class="report-card">
+        <h4>Herd Health Summary</h4>
+        <p>Overview of health metrics across your entire herd</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED TOPICS -->
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/alerts">
+        <mat-icon>chevron_right</mat-icon> Alerts & Notifications
+      </a>
+      <a routerLink="/animal-management">
+        <mat-icon>chevron_right</mat-icon> Animal Management
+      </a>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT NAVIGATION -->
+  <div class="page-nav">
+    <a routerLink="/trip-history" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Trip History</span>
+      </div>
+    </a>
+    <a routerLink="/alerts" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Alerts & Notifications</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

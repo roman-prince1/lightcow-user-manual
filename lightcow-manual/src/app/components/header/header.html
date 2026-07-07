@@ -1,0 +1,74 @@
+<header class="topbar">
+  <div class="logo-section">
+
+    <!-- Hamburger button -->
+    <button class="hamburger" (click)="toggleSidebar()">
+      <mat-icon>menu</mat-icon>
+    </button>
+
+    <div class="logo-box">
+     <img src="/images/logo.jpeg" alt="LightCow Logo"/>
+    </div>
+
+    <div class="logo-text">
+      <h2>Light<span class="blue">Cow</span></h2>
+      <small>User Manual</small>
+    </div>
+  </div>
+
+  <div class="search-section">
+    <div class="search-wrapper">
+      <mat-icon>search</mat-icon>
+      <input
+        type="text"
+        placeholder="Search documentation..."
+        [(ngModel)]="searchQuery"
+        (keyup.enter)="onSearch()"
+        (input)="onSearchInput()"
+      />
+    </div>
+
+    <!-- Search Results Dropdown -->
+    <div class="search-results" *ngIf="searchResults.length > 0">
+      <div
+        class="search-item"
+        *ngFor="let result of searchResults"
+        (click)="goToResult(result)">
+        <mat-icon>article</mat-icon>
+        <div>
+          <p class="result-title">{{ result.title }}</p>
+          <p class="result-category">{{ result.category?.name }}</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- No Results -->
+    <div class="search-results" *ngIf="searchQuery.length > 2 && searchResults.length === 0 && !searching">
+      <div class="search-item no-result">
+        <mat-icon>search_off</mat-icon>
+        <p>No results found for "{{ searchQuery }}"</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-section">
+    <a routerLink="/">
+      <mat-icon>home</mat-icon> Home
+    </a>
+
+    <!-- Language Buttons (EN / FR) -->
+    <div class="lang-buttons">
+      <button class="lang-btn" [class.active]="currentLang === 'en'" (click)="setLanguage('en')">
+        EN
+      </button>
+      <button class="lang-btn" [class.active]="currentLang === 'fr'" (click)="setLanguage('fr')">
+        FR
+      </button>
+    </div>
+
+    <!-- Dark mode button -->
+    <button class="dark-btn" (click)="toggleDarkMode()">
+      <mat-icon>{{ isDark ? 'light_mode' : 'dark_mode' }}</mat-icon>
+    </button>
+  </div>
+</header>

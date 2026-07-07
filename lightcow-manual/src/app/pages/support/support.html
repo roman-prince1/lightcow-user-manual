@@ -1,0 +1,231 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Support</span>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <h1>Support & Help</h1>
+
+  <!-- INFO BANNER -->
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Find answers to common questions, troubleshoot issues, and contact the LightCow support team for assistance.</p>
+  </div>
+
+  <!-- SECTION 1: Contact Support -->
+  <section class="doc-section">
+    <h2>Contact Support</h2>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <mat-icon>email</mat-icon>
+        <h4>Email Support</h4>
+        <p class="contact-info">system.support@lightgroup.co.com</p>
+        <p class="contact-sub">Response within 24 hours</p>
+      </div>
+      <div class="contact-card">
+        <mat-icon>phone</mat-icon>
+        <h4>Phone Support</h4>
+        <p class="contact-info">+237 683174716</p>
+        <p class="contact-sub">Mon-Fri, 8AM-6PM EST</p>
+      </div>
+      <div class="contact-card chat-card" routerLink="/live-chat">
+        <mat-icon>chat_bubble_outline</mat-icon>
+        <h4>Live Chat</h4>
+        <p class="contact-info">In-Platform Chat</p>
+        <p class="contact-sub">Available during business hours</p>
+        <span class="chat-cta">Start Chat →</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: FAQ -->
+  <section class="doc-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-question">
+          <mat-icon>help</mat-icon>
+          <h4>How often does the GPS location update?</h4>
+        </div>
+        <p>Standard tracking updates every 30 seconds when animals are moving. You can adjust this in tracker settings. Battery-saving mode updates every 5 minutes to extend battery life.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <mat-icon>help</mat-icon>
+          <h4>What should I do if a tracker goes offline?</h4>
+        </div>
+        <p>First, check the tracker's battery level. If it's low, recharge the device. Also verify that the area has cellular coverage. If the tracker remains offline for more than 24 hours after charging, contact support.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <mat-icon>help</mat-icon>
+          <h4>How accurate is the GPS tracking?</h4>
+        </div>
+        <p>Under good conditions (clear sky view), GPS accuracy is typically 5-10 meters. Accuracy may be reduced in areas with dense tree cover, buildings, or mountainous terrain.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <mat-icon>help</mat-icon>
+          <h4>Can I export my data?</h4>
+        </div>
+        <p>Yes, you can export animal records, trip history, and health data in CSV, Excel, or PDF formats. Navigate to the relevant section and click the "Export" button.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <mat-icon>help</mat-icon>
+          <h4>How long is trip history data retained?</h4>
+        </div>
+        <p>Trip history is stored for 12 months by default. Contact your administrator to request extended data retention periods.</p>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <mat-icon>help</mat-icon>
+          <h4>What browsers are supported?</h4>
+        </div>
+        <p>LightCow supports the latest versions of Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari. We recommend keeping your browser updated for the best experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Troubleshooting Guides -->
+  <section class="doc-section">
+    <h2>Troubleshooting Guides</h2>
+
+    <div class="trouble-grid">
+      <div class="trouble-card">
+        <div class="trouble-header">
+          <mat-icon>info</mat-icon>
+          <h4>Login Issues</h4>
+        </div>
+        <ul>
+          <li>Clear browser cache and cookies</li>
+          <li>Verify Caps Lock is off</li>
+          <li>Use password reset if needed</li>
+          <li>Try a different browser</li>
+          <li>Contact admin if account is locked</li>
+        </ul>
+      </div>
+      <div class="trouble-card">
+        <div class="trouble-header">
+          <mat-icon>info</mat-icon>
+          <h4>Map Not Loading</h4>
+        </div>
+        <ul>
+          <li>Check your internet connection</li>
+          <li>Disable browser ad blockers</li>
+          <li>Allow location services if prompted</li>
+          <li>Refresh the page</li>
+          <li>Clear browser cache</li>
+        </ul>
+      </div>
+      <div class="trouble-card">
+        <div class="trouble-header">
+          <mat-icon>info</mat-icon>
+          <h4>Missing Alerts</h4>
+        </div>
+        <ul>
+          <li>Check notification settings</li>
+          <li>Verify email/SMS contact info</li>
+          <li>Check spam/junk folders</li>
+          <li>Test notification channels</li>
+          <li>Review alert threshold settings</li>
+        </ul>
+      </div>
+      <div class="trouble-card">
+        <div class="trouble-header">
+          <mat-icon>info</mat-icon>
+          <h4>Data Not Updating</h4>
+        </div>
+        <ul>
+          <li>Click the refresh button</li>
+          <li>Check tracker online status</li>
+          <li>Verify cellular coverage in area</li>
+          <li>Confirm tracker battery level</li>
+          <li>Wait for next update cycle</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Report an Issue -->
+  <section class="doc-section">
+    <h2>Report an Issue</h2>
+
+    <div class="report-box">
+      <p>To report a technical issue or bug, please provide the following information:</p>
+      <ul>
+        <li>Detailed description of the problem</li>
+        <li>Steps to reproduce the issue</li>
+        <li>Browser and operating system version</li>
+        <li>Screenshots or error messages if available</li>
+        <li>Time and date when the issue occurred</li>
+        <li>Any animals, trackers, or features affected</li>
+      </ul>
+    </div>
+
+    <div class="info-banner green">
+      <mat-icon>info</mat-icon>
+      <p><strong>Priority Support:</strong> Critical issues affecting animal safety or large-scale operations receive priority response within 2 hours.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Documentation Feedback -->
+  <section class="doc-section">
+    <h2>Documentation Feedback</h2>
+
+    <div class="feedback-box">
+      <mat-icon>description</mat-icon>
+      <p>Help us improve this user manual by providing feedback on the documentation:</p>
+      <ul>
+        <li>Was this information helpful?</li>
+        <li>Are there topics we should add or expand?</li>
+        <li>Did you find any errors or outdated information?</li>
+        <li>What would make the documentation more useful?</li>
+      </ul>
+      <p class="feedback-email">Send documentation feedback to: <a href="mailto:docs@lightcow.com">system.support@lightgroup.co.com</a></p>
+    </div>
+  </section>
+
+  <!-- SECTION 6: Additional Resources -->
+  <section class="doc-section">
+    <h2>Additional Resources</h2>
+
+    <div class="resources-grid">
+      <div class="resource-card">
+        <h4>Video Tutorials</h4>
+        <p>Watch step-by-step video guides on our YouTube channel for visual learning.</p>
+      </div>
+      <div class="resource-card">
+        <h4>Webinars</h4>
+        <p>Join monthly webinars covering advanced features and best practices.</p>
+      </div>
+      <div class="resource-card">
+        <h4>User Community</h4>
+        <p>Connect with other LightCow users in our online community forum.</p>
+      </div>
+      <div class="resource-card">
+        <h4>Release Notes</h4>
+        <p>Stay informed about new features and updates in our release announcements.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREV NAVIGATION (last page — no next) -->
+  <div class="page-nav">
+    <a routerLink="/glossary" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Glossary</span>
+      </div>
+    </a>
+    <span></span>
+  </div>
+
+</div>

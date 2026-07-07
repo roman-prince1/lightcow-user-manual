@@ -1,0 +1,151 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Login</span>
+  </div>
+
+  <h1>Login to LightCow</h1>
+
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p>Learn how to access the LightCow platform securely and manage your login credentials.</p>
+  </div>
+
+<!-- SECTION 1: Accessing the Login Page -->
+<section class="doc-section">
+  <h2>Accessing the Login Page</h2>
+  <p>To access the LightCow platform, navigate to the web application URL provided by your system administrator. The login page is your secure gateway to all platform features.</p>
+
+  <div class="code-card">
+    <h4>Login URL Format</h4>
+    <code>https://lightcow.yourdomain.com/login</code>
+  </div>
+</section>
+
+<!-- SECTION 2: Login Steps -->
+<section class="doc-section">
+  <h2>Login Steps</h2>
+
+  <div class="step-list">
+    <div class="step-item">
+      <span class="step-num">1</span>
+      <div>
+        <h4>Enter Your Username</h4>
+        <p>Type the username assigned to you by your administrator in the Username field.</p>
+      </div>
+    </div>
+    <div class="step-item">
+      <span class="step-num">2</span>
+      <div>
+        <h4>Enter Your Password</h4>
+        <p>Type your password in the Password field. Passwords are case-sensitive.</p>
+      </div>
+    </div>
+    <div class="step-item">
+      <span class="step-num">3</span>
+      <div>
+        <h4>Click Login</h4>
+        <p>Click the "Login" button to access the platform.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Login page screenshot -->
+  <img src="images/login1.jpeg" alt="LightCow Login Page" class="doc-image"/>
+
+  <div class="info-banner green">
+    <mat-icon>info</mat-icon>
+    <p><strong>Remember Me Option:</strong> Check the "Remember Me" box to stay logged in on trusted devices. Do not use this option on shared computers.</p>
+  </div>
+</section>
+
+  <!-- SECTION 3: Forgot Password -->
+  <section class="doc-section">
+    <h2>Forgot Password</h2>
+    <p>If you've forgotten your password, click the "Forgot Password?" link on the login page. Follow these steps:</p>
+    <ol>
+      <li>Enter your registered email address</li>
+      <li>Click "Send Reset Link"</li>
+      <li>Check your email for password reset instructions</li>
+      <li>Click the link in the email (valid for 24 hours)</li>
+      <li>Create a new password following security requirements</li>
+    </ol>
+
+    <div class="info-banner red">
+      <mat-icon>error_outline</mat-icon>
+      <p><strong>Security Notice:</strong> If you don't receive the reset email within 10 minutes, check your spam folder or contact your system administrator.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Multi-Factor Authentication -->
+  <section class="doc-section">
+    <h2>Multi-Factor Authentication</h2>
+    <p>If MFA is enabled for your account, you'll need to complete an additional verification step after entering your password:</p>
+
+    <div class="mfa-list">
+      <div class="mfa-card">
+        <h4>SMS Verification</h4>
+        <p>Enter the 6-digit code sent to your registered mobile number.</p>
+      </div>
+      <div class="mfa-card">
+        <h4>Authenticator App</h4>
+        <p>Open your authenticator app and enter the generated code.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: Troubleshooting Login Issues -->
+  <section class="doc-section">
+    <h2>Troubleshooting Login Issues</h2>
+
+    <div class="trouble-list">
+      <div class="trouble-item">
+        <h4>Invalid Credentials</h4>
+        <p>Ensure Caps Lock is off and you're entering the correct username and password. After 5 failed attempts, your account will be locked for 15 minutes.</p>
+      </div>
+      <div class="trouble-item">
+        <h4>Account Locked</h4>
+        <p>Contact your system administrator to unlock your account if it remains locked after the timeout period.</p>
+      </div>
+      <div class="trouble-item">
+        <h4>Browser Issues</h4>
+        <p>Clear your browser cache and cookies, or try using a different supported browser.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED TOPICS -->
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/getting-started">
+        <mat-icon>chevron_right</mat-icon> Getting Started
+      </a>
+      <a routerLink="/configuration">
+        <mat-icon>chevron_right</mat-icon> Configuration
+      </a>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT NAVIGATION -->
+  <div class="page-nav">
+    <a routerLink="/getting-started" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Getting Started</span>
+      </div>
+    </a>
+    <a routerLink="/dashboard" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Dashboard</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

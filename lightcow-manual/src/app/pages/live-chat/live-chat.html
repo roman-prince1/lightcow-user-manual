@@ -1,0 +1,63 @@
+<div class="chat-page">
+
+  <!-- HEADER -->
+  <div class="chat-header">
+    <div class="chat-header-info">
+      <div class="avatar">
+        <mat-icon>support_agent</mat-icon>
+      </div>
+      <div>
+        <h3>LightCow Support</h3>
+        <span class="status">
+          <span class="dot"></span> Online
+        </span>
+      </div>
+    </div>
+    <p class="chat-subtitle">Ask us anything about the LightCow platform</p>
+  </div>
+
+  <!-- MESSAGES -->
+  <div class="messages-container" #messageContainer>
+
+    <!-- Welcome message -->
+    <div class="message staff">
+      <div class="message-bubble">
+        <p>👋 Welcome to LightCow Support! How can we help you today?</p>
+        <span class="time">Now</span>
+      </div>
+    </div>
+
+    <!-- Dynamic messages -->
+    <div
+      *ngFor="let msg of messages"
+      class="message"
+      [class.visitor]="msg.sender === 'visitor'"
+      [class.staff]="msg.sender === 'staff'">
+      <div class="message-bubble">
+        <p>{{ msg.message }}</p>
+        <span class="time">{{ formatTime(msg.created_at) }}</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- INPUT -->
+  <div class="chat-input-section">
+    <div class="chat-input-wrapper">
+      <textarea
+        [(ngModel)]="newMessage"
+        (keydown)="onKeyPress($event)"
+        placeholder="Type your message here..."
+        rows="1">
+      </textarea>
+      <button
+        class="send-btn"
+        (click)="sendMessage()"
+        [disabled]="!newMessage.trim()">
+        <mat-icon>send</mat-icon>
+      </button>
+    </div>
+    <p class="input-hint">Press Enter to send • Shift+Enter for new line</p>
+  </div>
+
+</div>

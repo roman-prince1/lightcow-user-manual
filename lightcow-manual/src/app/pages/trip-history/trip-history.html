@@ -1,0 +1,130 @@
+<div class="page">
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <span routerLink="/">Home</span>
+    <mat-icon>chevron_right</mat-icon>
+    <span>Trip History</span>
+  </div>
+
+  <!-- PAGE TITLE -->
+  <h1>Trip History</h1>
+
+   <!-- Login page screenshot -->
+  <img src="images/image17.png" alt="LightCow Login Page" class="doc-image"/>
+
+
+  <!-- INFO BANNER -->
+  <div class="info-banner">
+    <mat-icon>info</mat-icon>
+    <p>Review historical movement patterns, analyze animal behavior, and generate movement reports using the Trip History feature.</p>
+  </div>
+
+  <!-- SECTION 1: Viewing Trip History -->
+  <section class="doc-section">
+    <h2>Viewing Trip History</h2>
+    <p>Access historical location data to understand movement patterns and animal behavior over time.</p>
+    <ol>
+      <li>Select an animal from the dropdown list</li>
+      <li>Choose a date range for the historical data</li>
+      <li>Click "Load History" to display the movement path on the map</li>
+    </ol>
+  </section>
+
+  <!-- SECTION 2: Timeline Playback -->
+  <section class="doc-section">
+    <h2>Timeline Playback</h2>
+    <p>Replay animal movements with the interactive timeline controls:</p>
+
+    <div class="info-table">
+      <div class="info-row">
+        <span class="label">Play/Pause:</span>
+        <span class="value">Animate the animal's path over the selected time period</span>
+      </div>
+      <div class="info-row">
+        <span class="label">Speed Control:</span>
+        <span class="value">Adjust playback speed (1x, 2x, 5x, 10x)</span>
+      </div>
+      <div class="info-row">
+        <span class="label">Timeline Scrubber:</span>
+        <span class="value">Drag to jump to specific points in time</span>
+      </div>
+    </div>
+
+    <div class="info-banner">
+      <mat-icon>info</mat-icon>
+      <p><strong>Data Retention:</strong> Trip history is stored for 12 months. Contact your administrator to request extended data retention.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 3: Movement Statistics -->
+  <section class="doc-section">
+    <h2>Movement Statistics</h2>
+    <p>The statistics panel displays key movement metrics:</p>
+
+     <img src="images/image21.png" alt="LightCow Login Page" class="doc-image"/>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <h4>Total Distance Traveled</h4>
+        <p>Cumulative distance moved during the selected period</p>
+      </div>
+      <div class="stat-card">
+        <h4>Average Speed</h4>
+        <p>Mean movement speed when the animal was in motion</p>
+      </div>
+      <div class="stat-card">
+        <h4>Time in Motion</h4>
+        <p>Total active time vs. stationary time</p>
+      </div>
+      <div class="stat-card">
+        <h4>Sites Visited</h4>
+        <p>List of geofenced areas entered during the period</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: Exporting Trip Data -->
+  <section class="doc-section">
+    <h2>Exporting Trip Data</h2>
+    <p>Generate reports and export movement data in various formats:</p>
+    <ul>
+      <li><strong>CSV Export:</strong> Download raw GPS coordinates with timestamps</li>
+      <li><strong>PDF Report:</strong> Generate formatted report with map and statistics</li>
+      <li><strong>KML File:</strong> Export for use in Google Earth or other GIS applications</li>
+      <li><strong>Excel Report:</strong> Detailed spreadsheet with movement analytics</li>
+    </ul>
+  </section>
+
+  <!-- RELATED TOPICS -->
+  <div class="related-topics">
+    <h4>Related Topics</h4>
+    <div class="related-links">
+      <a routerLink="/live-tracking">
+        <mat-icon>chevron_right</mat-icon> Live Tracking
+      </a>
+      <a routerLink="/site-management">
+        <mat-icon>chevron_right</mat-icon> Site Management
+      </a>
+    </div>
+  </div>
+
+  <!-- PREV / NEXT NAVIGATION -->
+  <div class="page-nav">
+    <a routerLink="/live-tracking" class="nav-prev">
+      <mat-icon>chevron_left</mat-icon>
+      <div>
+        <small>Previous</small>
+        <span>Live Tracking</span>
+      </div>
+    </a>
+    <a routerLink="/physiological-monitoring" class="nav-next">
+      <div>
+        <small>Next</small>
+        <span>Physiological Monitoring</span>
+      </div>
+      <mat-icon>chevron_right</mat-icon>
+    </a>
+  </div>
+
+</div>

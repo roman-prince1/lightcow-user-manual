@@ -1,0 +1,49 @@
+<div class="sidebar" [class.closed]="!sidebarService.isOpen()">
+  <ul>
+    <li routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+      <mat-icon>home</mat-icon> <span>Home</span>
+    </li>
+    <li routerLink="/introduction" routerLinkActive="active">
+      <mat-icon>menu_book</mat-icon> <span>Introduction</span>
+    </li>
+    <li routerLink="/getting-started" routerLinkActive="active">
+      <mat-icon>rocket_launch</mat-icon> <span>Getting Started</span>
+    </li>
+    <li routerLink="/dashboard" routerLinkActive="active">
+      <mat-icon>dashboard</mat-icon> <span>Dashboard</span>
+    </li>
+    <li routerLink="/live-tracking" routerLinkActive="active">
+      <mat-icon>location_on</mat-icon> <span>Live Tracking</span>
+    </li>
+    <li routerLink="/trip-history" routerLinkActive="active">
+      <mat-icon>route</mat-icon> <span>Trip History</span>
+    </li>
+    <li routerLink="/physiological-monitoring" routerLinkActive="active">
+      <mat-icon>monitor_heart</mat-icon> <span>Physiological Monitoring</span>
+    </li>
+    <li routerLink="/alerts" routerLinkActive="active">
+      <mat-icon>notifications</mat-icon> <span>Alerts & Notifications</span>
+    </li>
+    <li routerLink="/animal-management" routerLinkActive="active">
+      <mat-icon>pets</mat-icon> <span>Animal Management</span>
+    </li>
+    <li routerLink="/tracker-management" routerLinkActive="active">
+      <mat-icon>cell_tower</mat-icon> <span>Tracker Management</span>
+    </li>
+    <li routerLink="/site-management" routerLinkActive="active">
+      <mat-icon>map</mat-icon> <span>Site Management</span>
+    </li>
+    <li routerLink="/herd-prophylaxis" routerLinkActive="active">
+      <mat-icon>vaccines</mat-icon> <span>Herd Prophylaxis</span>
+    </li>
+    <li routerLink="/configuration" routerLinkActive="active">
+      <mat-icon>settings</mat-icon> <span>Configuration</span>
+    </li>
+    <li routerLink="/glossary" routerLinkActive="active">
+      <mat-icon>library_books</mat-icon> <span>Glossary</span>
+    </li>
+    <li routerLink="/support" routerLinkActive="active">
+      <mat-icon>help</mat-icon> <span>Support</span>
+    </li>
+  </ul>
+</div>

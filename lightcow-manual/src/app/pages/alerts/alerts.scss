@@ -1,0 +1,249 @@
+.page {
+  padding: 32px 48px;
+  max-width: 900px;  margin: 0 auto;
+
+  //Breadcrumb
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 16px;
+    cursor: pointer;
+
+    span:first-child:hover {
+      color: #2e5192;
+      text-decoration: underline;
+    }
+
+    mat-icon {
+      font-size: 16px;
+      width: 16px;
+      height: 16px;
+      color: #aaa;
+    }
+
+    span:last-child { color: #444; }
+  }
+
+  //Page Title
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+  }
+
+  //Info Banners
+  .info-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 24px;
+
+    mat-icon {
+      font-size: 20px;
+      width: 20px;
+      height: 20px;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 14px;
+      color: #444;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    &.green {
+      background: #f0f7f0;
+      border-left: 4px solid #2e5192;
+      mat-icon { color: #2e5192; }
+    }
+  }
+
+  //Doc Sections
+  .doc-section {
+    margin-bottom: 40px;
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 16px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+
+    ol, ul {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 24px;
+
+      li {
+        font-size: 14px;
+        color: #555;
+        line-height: 1.6;
+      }
+    }
+  }
+
+  //Alert List
+  .alert-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 8px;
+
+    .alert-card {
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 20px;
+
+      h4 {
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 6px;
+      }
+
+      p {
+        font-size: 13px;
+        color: #777;
+        margin: 0;
+        line-height: 1.5;
+      }
+
+      &.critical h4 { color: #d32f2f; }
+      &.warning h4  { color: #f57c00; }
+      &.info h4     { color: #2e5192; }
+    }
+  }
+
+  //Channels Grid
+  .channels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+
+    .channel-card {
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+
+      h4 {
+        font-size: 14px;
+        font-weight: 600;
+        color: #1a1a1a;
+        margin-bottom: 8px;
+      }
+
+      p {
+        font-size: 13px;
+        color: #777;
+        margin: 0;
+        line-height: 1.5;
+      }
+    }
+  }
+
+  //Related Topics
+  .related-topics {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin-bottom: 32px;
+
+    h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 14px;
+    }
+
+    .related-links {
+      display: flex;
+      gap: 40px;
+
+      a {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 14px;
+        color: #2e5192;
+        text-decoration: none;
+        transition: color 0.2s;
+
+        mat-icon {
+          font-size: 18px;
+          width: 18px;
+          height: 18px;
+        }
+
+        &:hover {
+          color: #1b3057;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+
+  //Page Navigation
+  .page-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+    border-top: 1px solid #e0e0e0;
+
+    a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #333;
+      transition: color 0.2s;
+
+      &:hover { color: #2e5192; }
+
+      small {
+        display: block;
+        font-size: 11px;
+        color: #888;
+        margin-bottom: 2px;
+      }
+
+      span {
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      mat-icon {
+        font-size: 20px;
+        width: 20px;
+        height: 20px;
+        color: #888;
+      }
+    }
+
+    .nav-next { text-align: right; }
+  }
+
+   .doc-image {
+  width: 500px;
+  border: 2px solid white
+ }
+ 
+}
